@@ -1,8 +1,8 @@
 
-<h1 align="center">Hi, I'm Daniel Vitor! </h1>
+<h1 align="center">Olá! Eu sou Daniel Vitor!!</h1>
 
 <h3 align="center">
-  Software Developer | Backend Engineering | AI & Automation
+  Desenvolvedor de Software | Python | Automação | Inteligência Artificial
 </h3>
 
 <p align="center">
@@ -16,72 +16,77 @@
 
 ---
 
-## About Me
+## Sobre mim
 
-I'm a Software Developer graduated in Information Systems, with
-professional experience in backend development, process automation,
-and AI-powered solutions.
+Sou Desenvolvedor de Software, formado em Sistemas de Informação pela PUC Minas, com experiência em desenvolvimento backend, automação de processos e integração de soluções de Inteligência Artificial em ambientes corporativos.
 
-I enjoy building scalable APIs, integrating systems, and developing
-solutions that improve business processes through technology.
+Tenho interesse em desenvolver soluções que otimizem processos, automatizem tarefas e conectem sistemas por meio de APIs e tecnologias de IA.
 
-- 🎓 B.Sc. in Information Systems — PUC Minas
-- 💻 Experience in Backend Development and Automation
-- 🤖 Interested in Artificial Intelligence and LLM integrations
-- 🔗 Experienced with REST APIs and system integrations
-- 🌎 Based in Brazil
+-  Bacharel em Sistemas de Informação — PUC Minas
+-  Desenvolvimento com Python
+-  Automação de processos e integrações
+-  Inteligência Artificial e integração de LLMs
+-  Desenvolvimento e integração de APIs REST
+-  Belo Horizonte, MG — Brasil
 
 ---
 
-## Tech Stack
+## Tecnologias e ferramentas
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![CSharp](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+### Linguagem principal
 
-### Backend & Databases
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+### Backend e APIs
+
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20APIs-005571?style=flat-square)
+![REST API](https://img.shields.io/badge/APIs_REST-005571?style=flat-square)
 
-### Tools & Technologies
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+### Automação e Inteligência Artificial
+
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white)
+![OpenAI](https://img.shields.io/badge/IA_e_LLMs-412991?style=flat-square&logo=openai&logoColor=white)
 
-### Areas of Interest
-- Backend Engineering
-- Artificial Intelligence & LLMs
-- Process Automation
-- API Development & Integrations
-- Data Engineering
+### Bancos de dados e infraestrutura
 
----
-
-## Featured Projects
-
-### 🤖 AI-Powered Process Automation API
-Backend solution focused on process automation and AI integration.
-
-**Technologies:** Python, FastAPI, Pydantic, Docker.
-
-### ⚙️ Process Management API
-API designed for process management, applying Hexagonal Architecture principles.
-
-**Technologies:** Python, FastAPI.
-
-### 📦 Inventory API
-Backend application focused on inventory management and API development.
-
-**Technologies:** Python, REST APIs.
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-## GitHub Statistics
+## Principais áreas de atuação
+
+- Desenvolvimento Backend com Python
+- Automação de processos e tarefas
+- Integração de sistemas e APIs REST
+- Inteligência Artificial e LLMs
+- Otimização de processos corporativos
+
+---
+
+## Projetos em destaque
+
+### 🤖 API de Automação de Processos com IA
+Solução backend voltada à automação de processos e integração de recursos de Inteligência Artificial.
+
+**Tecnologias:** Python, FastAPI, Pydantic e Docker.
+
+### ⚙️ API de Gerenciamento de Processos
+Aplicação backend com foco na organização e gerenciamento de processos, utilizando princípios de Arquitetura Hexagonal.
+
+**Tecnologias:** Python e FastAPI.
+
+### 📦 API de Gerenciamento de Estoque
+Projeto backend para gerenciamento de estoque e desenvolvimento de APIs.
+
+**Tecnologia principal:** Python.
+
+---
+
+## Estatísticas do GitHub
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=DanielVSalv&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
@@ -91,5 +96,5 @@ Backend application focused on inventory management and API development.
 ---
 
 <p align="center">
-  <i>Building solutions, learning continuously, and turning ideas into code.</i>
+  <i>Desenvolvendo soluções inteligentes por meio de Python, automação e tecnologia.</i>
 </p>
