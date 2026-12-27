@@ -85,15 +85,6 @@ Projeto backend para gerenciamento de estoque e desenvolvimento de APIs.
 
 ---
 
-## Estatísticas do GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DanielVSalv&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanielVSalv&layout=compact&theme=github_dark&hide_border=true" />
-</p>
-
----
-
 <p align="center">
   <i>Desenvolvendo soluções inteligentes por meio de Python, automação e tecnologia.</i>
 </p>
