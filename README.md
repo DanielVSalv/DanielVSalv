@@ -69,17 +69,17 @@ Tenho interesse em desenvolver soluções que otimizem processos, automatizem ta
 
 ## Projetos em destaque
 
-### 🤖 API de Automação de Processos com IA
+### API de Automação de Processos com IA
 Solução backend voltada à automação de processos e integração de recursos de Inteligência Artificial.
 
 **Tecnologias:** Python, FastAPI, Pydantic e Docker.
 
-### ⚙️ API de Gerenciamento de Processos
+### API de Gerenciamento de Processos
 Aplicação backend com foco na organização e gerenciamento de processos, utilizando princípios de Arquitetura Hexagonal.
 
 **Tecnologias:** Python e FastAPI.
 
-### 📦 API de Gerenciamento de Estoque
+### API de Gerenciamento de Estoque
 Projeto backend para gerenciamento de estoque e desenvolvimento de APIs.
 
 **Tecnologia principal:** Python.
