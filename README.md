@@ -46,7 +46,6 @@ Tenho interesse em desenvolver soluções que otimizem processos, automatizem ta
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white)
-![OpenAI](https://img.shields.io/badge/IA_e_LLMs-412991?style=flat-square&logo=openai&logoColor=white)
 
 ### Bancos de dados e infraestrutura
 
