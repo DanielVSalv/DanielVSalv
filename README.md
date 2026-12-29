@@ -22,12 +22,12 @@ Sou Desenvolvedor de Software, formado em Sistemas de Informação pela PUC Mina
 
 Tenho interesse em desenvolver soluções que otimizem processos, automatizem tarefas e conectem sistemas por meio de APIs e tecnologias de IA.
 
--  Bacharel em Sistemas de Informação — PUC Minas
+-  Bacharel em Sistemas de Informação - PUC Minas
 -  Desenvolvimento com Python
 -  Automação de processos e integrações
 -  Inteligência Artificial e integração de LLMs
 -  Desenvolvimento e integração de APIs REST
--  Belo Horizonte, MG — Brasil
+-  Belo Horizonte, MG - Brasil
 
 ---
 
